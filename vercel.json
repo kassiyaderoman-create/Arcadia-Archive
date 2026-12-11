@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {"source": "/admin", "destination": "/api/arcadia-admin?arcadia_endpoint=admin"},
+    {"source": "/admin/login", "destination": "/api/arcadia-admin?arcadia_endpoint=login"},
+    {"source": "/admin/save", "destination": "/api/arcadia-admin?arcadia_endpoint=save"},
+    {"source": "/admin/logout", "destination": "/api/arcadia-admin?arcadia_endpoint=logout"},
+    {"source": "/api/site-content", "destination": "/api/arcadia-admin?arcadia_endpoint=content"}
+  ]
+}
